@@ -1,0 +1,32 @@
+# Dependencias
+node_modules
+npm-debug.log*
+
+# Archivos de Next.js
+.next
+out
+
+# Variables de entorno
+.env*.local
+.env
+
+# Archivos de desarrollo
+.git
+.gitignore
+README.md
+.vscode
+.idea
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de prueba
+coverage
+.nyc_output
+
+# Archivos temporales
+*.log
+*.swp
+*.swo
+*~
